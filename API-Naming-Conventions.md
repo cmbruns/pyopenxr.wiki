@@ -6,6 +6,6 @@ An exception is string values, which are the same in the python and C APIs. Both
 
 | symbol     | Python example                        | C example               |
 | ---------- | ------------------------------------- | ----------------------- |
-| enum       | `xr.Result`                           | `xrResult`              |
+| enum type  | `xr.Result`                           | `xrResult`              |
 | enum value | `xr.Result.VALIDATION_FAILURE`        | `XR_VALIDATION_FAILURE` |
 | function   | `xr.create_instance(...)`             | `xrCreateInstance(...)` |
