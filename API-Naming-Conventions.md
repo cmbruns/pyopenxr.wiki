@@ -11,3 +11,4 @@ An exception is string values, which are the same in the python and C APIs. Both
 | function    | `xr.create_instance(...)`             | `xrCreateInstance(...)`   |
 | constant    | `xr.MAX_SYSTEM_NAME_SIZE`             | `XR_MAX_SYSTEM_NAME_SIZE` |
 | struct name | `xr.ExtensionProperties`              | `XrExtensionProperties`   |
+| type alias  | `xr.Version`                          | `XrVersion`               |
