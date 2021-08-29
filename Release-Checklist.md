@@ -1,13 +1,23 @@
-- [ ] Update and install latest OpenXR-SDK from github
-   - [ ] On Windows, be sure to set the DYNAMIC_LOADER option in CMake, because we need a shared DLL library.
-- [ ] Update latest OpenXR-Registry from github
-- [ ] Build and install libclang
-- [ ] Pull latest pyopenxr sources from github
-- [ ] Generate: Run CMake and configure src/generate/CMakeLists.txt with build folder outside of src.
-- [ ] Commit to local repository
-- [ ] Run tests
-- [ ] `python -m build --sdist --wheel`
-- [ ] `twine upload --repository pypi dist/*`
-- [ ] Create tag like `1.0.1901` at current HEAD
-- [ ] Push to github INCLUDING TAGS
-- [ ] Write release notes and publish release on github
+* On Linux:
+  - [ ] Update and install latest OpenXR-SDK from github
+  - [ ] Update latest OpenXR-Registry from github
+  - [ ] Build and install libclang
+  - [ ] Pull latest pyopenxr sources from github
+  - [ ] Generate: Run CMake and configure src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Run tests
+  - [ ] Commit to local repository
+  - [ ] Push to github
+* On Windows:
+  - [ ] Update and install latest OpenXR-SDK from github
+    - [ ] On Windows, be sure to set the DYNAMIC_LOADER option in CMake, because we need a shared DLL library.
+  - [ ] Update latest OpenXR-Registry from github
+  - [ ] Build and install libclang
+  - [ ] Pull latest pyopenxr sources from github
+  - [ ] Generate: Run CMake and configure src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Run tests
+  - [ ] Commit to local repository
+  - [ ] `python -m build --sdist --wheel`
+  - [ ] `twine upload --repository pypi dist/*`
+  - [ ] Create tag like `1.0.1901` at current HEAD
+  - [ ] Push to github INCLUDING TAGS
+  - [ ] Write release notes and publish release on github
