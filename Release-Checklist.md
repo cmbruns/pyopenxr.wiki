@@ -1,5 +1,5 @@
 * On Linux:
-  - [ ] Update and install latest OpenXR-SDK from github
+  - [ ] Update and install latest OpenXR-SDK-Source from github
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
@@ -8,7 +8,7 @@
   - [ ] Commit to local repository
   - [ ] Push to github
 * On Windows:
-  - [ ] Update and install latest OpenXR-SDK from github
+  - [ ] Update and install latest OpenXR-SDK-Source from github
     - [ ] On Windows, be sure to set the DYNAMIC_LOADER option in CMake, because we need a shared DLL library.
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
