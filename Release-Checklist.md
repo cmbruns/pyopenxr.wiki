@@ -3,7 +3,8 @@
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
-  - [ ] Generate: Run CMake and configure src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Generate: Run CMake and configure/generated src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Build and install python api layer shared library
   - [ ] Run tests
   - [ ] Commit to local repository
   - [ ] Push to github
@@ -13,7 +14,8 @@
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
-  - [ ] Generate: Run CMake and configure src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Generate: Run CMake and configure/generate src/generate/CMakeLists.txt with build folder outside of src.
+  - [ ] Build and install python api layer shared library
   - [ ] Run tests
   - [ ] Commit to local repository
   - [ ] `python -m build --sdist --wheel`
