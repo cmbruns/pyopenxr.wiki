@@ -1,5 +1,6 @@
 * On Linux:
   - [ ] Update and install latest OpenXR-SDK-Source from github
+    - [ ] Don't use external jsoncpp
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
