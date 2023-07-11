@@ -1,4 +1,4 @@
-* On Linux:
+* On Linux (Ubuntu 18 LTS for backward compatibility):
   - [ ] Update and install latest OpenXR-SDK-Source from github
     - [ ] Don't use external jsoncpp
   - [ ] Update latest OpenXR-Registry from github
