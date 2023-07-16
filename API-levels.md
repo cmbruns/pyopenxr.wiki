@@ -1,6 +1,8 @@
-## Level 1: ctypes API level
+## pyopenxr API Level 1: ctypes API level
 
 The lowest level pyopenxr API is the ctypes level.
+
+* Function names exactly match the C language OpenXR API
 
 ```python
 import xr
