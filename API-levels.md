@@ -19,7 +19,7 @@ if result != xr.Result.SUCCESS:
 xrr.xrDestroyInstance(instance)  # Clean up
 ```
 
-Level 2: pythonic API
+## Level 2: pythonic API
 
 This is the recommended API.
 
