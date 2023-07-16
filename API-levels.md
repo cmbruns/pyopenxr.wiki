@@ -30,7 +30,7 @@ There is a one-to-one correspondence between level 1 and level 2 functions.
 * Output parameters are generated as return values. Non-success return codes result in exceptions.
 * The "two call" paradigm is automatically invoked for functions returning an array.
 
-```
+```python
 import xr
 
 instance = xr.create_instance(
