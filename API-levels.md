@@ -43,3 +43,8 @@ instance = xr.create_instance(
 
 xr.destroy_instance(instance)  # Clean up
 ```
+
+## Level 3: Object oriented API
+
+* Context managers help clean up resources
+
