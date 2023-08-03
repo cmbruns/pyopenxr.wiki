@@ -1,10 +1,11 @@
-## pyopenxr API Level 0: ctypes raw_functions API level
+## Level 0: pyopenxr ctypes raw_functions API
 
 The lowest level pyopenxr API is the level "0" raw_functions ctypes level.  Don't use these unless you need to. If you find yourself needing to use the raw_functions, please open an issue so we can figure out if some change to the level 1 API design is needed.
 
 * Function names exactly match the C language OpenXR API e.g. [`xrCreateInstance`](https://registry.khronos.org/OpenXR/specs/1.0/man/html/xrCreateInstance.html)
     * Function return values are error codes. You should check these every time.
     * Function output object are passed as parameters by reference.
+* Classes, enums, and constants come from the level 1 pythonic API (see below)
 
 ```python
 import xr
@@ -25,7 +26,7 @@ if result != xr.Result.SUCCESS:
     raise RuntimeError("call failed")
 ```
 
-## Level 1: pythonic API
+## Level 1: pyopenxr pythonic API
 
 This is the recommended API.
 
