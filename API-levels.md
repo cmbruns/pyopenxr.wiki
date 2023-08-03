@@ -20,7 +20,9 @@ result = xrr.xrCreateInstance(
 if result != xr.Result.SUCCESS:
     raise RuntimeError("call failed")
 
-xrr.xrDestroyInstance(instance)  # Clean up
+result = xrr.xrDestroyInstance(instance)  # Clean up
+if result != xr.Result.SUCCESS:
+    raise RuntimeError("call failed")
 ```
 
 ## Level 1: pythonic API
