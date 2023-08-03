@@ -29,9 +29,9 @@ if result != xr.Result.SUCCESS:
 
 This is the recommended API.
 
-There is a one-to-one correspondence between level 1 and level 2 functions.
+There is a one-to-one correspondence between level 0 and level 1 functions.
 
-* Functions are named using lower_case_separated_by_underscores.
+* Functions are named using lower_case_separated_by_underscores. e.g. `xr.create_instance()`
 * Functions are located in the xr module namespace, and thus have their initial "xr" prefix removed.
 * Output parameters are generated as return values. Non-success return codes result in exceptions.
 * The "two call" paradigm is automatically invoked for functions returning an array.
