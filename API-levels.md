@@ -1,8 +1,10 @@
-## pyopenxr API Level 1: ctypes API level
+## pyopenxr API Level 0: ctypes raw_functions API level
 
-The lowest level pyopenxr API is the ctypes level.
+The lowest level pyopenxr API is the level "0" raw_functions ctypes level.  Don't use these unless you need to. If you find yourself needing to use the raw_functions, please open an issue so we can figure out if some change to the level 1 API design is needed.
 
-* Function names exactly match the C language OpenXR API
+* Function names exactly match the C language OpenXR API e.g. [`xrCreateInstance`](https://registry.khronos.org/OpenXR/specs/1.0/man/html/xrCreateInstance.html)
+    * Function return values are error codes. You should check these every time.
+    * Function output object are passed as parameters by reference.
 
 ```python
 import xr
@@ -21,7 +23,7 @@ if result != xr.Result.SUCCESS:
 xrr.xrDestroyInstance(instance)  # Clean up
 ```
 
-## Level 2: pythonic API
+## Level 1: pythonic API
 
 This is the recommended API.
 
@@ -44,7 +46,21 @@ instance = xr.create_instance(
 xr.destroy_instance(instance)  # Clean up
 ```
 
-## Level 3: Object oriented API
+Atom handle classes like `xr.Instance` can be used as python context managers, to clean themselves up automatically.
 
-* Context managers help clean up resources
+```python
+import xr
+
+with xr.Instance(create_info=xr.InstanceCreateInfo(
+    enabled_extension_names=[xr.KHR_OPENGL_ENABLE_EXTENSION_NAME],
+)) as instance:
+    pass
+# instance is automatically cleaned up at the end.
+```
+
+## Level 2: Extended API
+
+* Includes helper classes and functions not found in the C++ OpenXR API.
+* These codes are subject to much more rapid change than the level 1 API. So use them with caution.
+
 
