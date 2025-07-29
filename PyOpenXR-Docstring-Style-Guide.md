@@ -49,18 +49,40 @@ def get_instance_proc_addr(instance: xr.Instance, name: str) -> xr.PFN_xrVoidFun
 ### Class
 
 ```python
-class GraphicsRequirementsOpenGLKHR:
+class Instance:
     """
-    OpenGL graphics requirements provided by the XR_KHR_opengl_enable extension.
+    Opaque handle to an OpenXR instance object.
 
-    :ivar min_api_version_supported: Minimum OpenGL version supported.
-    :vartype min_api_version_supported: int
-    :ivar max_api_version_supported: Maximum OpenGL version supported.
-    :vartype max_api_version_supported: int
+    An `xr.Instance` represents a connection between an OpenXR application and the
+    OpenXR runtime. It encapsulates all runtime-managed state and serves as the root
+    object for most OpenXR operations, including system queries, session creation,
+    and extension dispatch.
+
+    Instances are created via :func:`xr.create_instance`, and may be destroyed using
+    :func:`xr.destroy_instance`. The runtime guarantees support for at least one
+    instance per process, though multiple instances may be allowed depending on
+    implementation.
+
+    This object is opaque and cannot be directly inspected or modified. All interaction
+    must occur through OpenXR API functions.
+
+    :seealso: :func:`xr.create_instance`, :func:`xr.destroy_instance`, :class:`xr.InstanceCreateInfo`
     """
 ```
 
 ### Module
+
+```python
+"""
+`xr` is the root module of pyopenxr, an unofficial Python binding for the OpenXR SDK.
+
+It provides low-level access to the core OpenXR API for interacting with VR and AR runtimes,
+including system queries, session management, and extension dispatch. This module wraps the
+standard C interface in a Pythonic structure while preserving fidelity to the original spec.
+
+For high-level utilities and ergonomic abstractions, see submodules and helper packages.
+"""
+```
 
 ```python
 """
