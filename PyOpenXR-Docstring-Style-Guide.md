@@ -105,15 +105,6 @@ NAME = "XR_KHR_opengl_enable"
 """The extension name string used during instance creation."""
 ```
 
-### Decorator
-
-```python
-@xr.ensure_extension(NAME)
-def get_something(...):
-    """
-    Ensures the required extension is enabled before proceeding.
-    """
-```
 
 ## Notes
 
