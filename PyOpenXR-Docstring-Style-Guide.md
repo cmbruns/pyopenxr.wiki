@@ -86,15 +86,16 @@ For high-level utilities and ergonomic abstractions, see submodules and helper p
 
 ```python
 """
-xr.ext.KHR.opengl_enable
+Module xr.ext.KHR.opengl_enable — Python bindings for the XR_KHR_opengl_enable extension.
 
-Bindings for XR_KHR_opengl_enable. Includes methods and constants for OpenGL support.
+This module provides access to OpenGL-specific graphics requirements via OpenXR.
+It exposes a Pythonic wrapper around `xrGetOpenGLGraphicsRequirementsKHR`, allowing
+applications to query the minimum and maximum supported OpenGL versions for a given system.
 
-Functions:
-- :func:`get_opengl_graphics_requirements`
+To use this extension, ensure `"XR_KHR_opengl_enable"` is included in the list of
+enabled extensions during instance creation.
 
-Constants:
-- :data:`NAME`
+:see: https://registry.khronos.org/OpenXR/specs/1.1/man/html/XR_KHR_opengl_enable.html
 """
 ```
 
