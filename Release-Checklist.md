@@ -23,6 +23,7 @@
   - [ ] Run tests
   - [ ] Commit to local repository
   - [ ] `python -m build --sdist --wheel`
+  - [ ] `twine check dist/*`
   - [ ] `twine upload --repository pypi dist/*`
   - [ ] Create tag like `1.0.1901` at current HEAD
   - [ ] Push pyopenxr to github INCLUDING TAGS
