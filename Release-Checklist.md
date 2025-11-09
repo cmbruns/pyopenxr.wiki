@@ -5,8 +5,9 @@
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
   - [ ] Pull latest pyopenxr_examples sources from github
-  - [ ] Generate: Run CMake and configure/generated src/generate/CMakeLists.txt with build folder outside of src.
-  - [ ] Build and install python api layer shared library
+  - Run cmake twice: once for native x86_64, and once for android aarch64 cross-build
+    - [ ] Generate: Run CMake and configure/generate using top level CMakeLists.txt.
+    - [ ] Build and install python api layer shared library
   - [ ] Run tests
   - [ ] Commit to local repository
   - [ ] Push pyopenxr to github
