@@ -5,7 +5,7 @@ PyOpenXR needs to figure out which platform binary modules to load. These functi
 | ----------------------------- | ------------------ | ---------- | ------- | ------- |
 | `platform.system()`           | Linux              | Windows    | Android |         |
 | `platform.machine()`          | x86_64             | AMD64      | aarch64 |         |
-| `platform.architecture()`     |                    | ('64bit', 'WindowsPE') |         | ('64bit', 'ELF') |
+| `platform.architecture()`     | ('64bit', 'ELF')   | ('64bit', 'WindowsPE') |         | ('64bit', 'ELF') |
 | `platform.release()`          | 6.8.0-138-generic  | 10         | 14      |         |
 | `platform.uname['system']`    | Linux              | Windows    | Android |         |
 | `platform.uname['release']`   | 6.8.0-138-generic  | 10         | 14      |         |
