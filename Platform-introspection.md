@@ -4,7 +4,7 @@ PyOpenXR needs to figure out which platform binary modules to load. These functi
 | Property  \\ Platform         | Ubuntu 22 x86_64   | Windows 10 | Quest 3 | RaspiOS |
 | ----------------------------- | ------------------ | ---------- | ------- | ------- |
 | `platform.system()`           | Linux              | Windows    | Android |         |
-| `platform.machine()`          | x86_64             | AMD64      | aarch64 | arch64  |
+| `platform.machine()`          | x86_64             | AMD64      | aarch64 | aarch64  |
 | `platform.architecture()`     | ('64bit', 'ELF') | ('64bit', 'WindowsPE') | ('64bit', '') | ('64bit', 'ELF') |
 | `platform.release()`          | 6.8.0-138-generic  | 10         | 14      |         |
 | `platform.uname['system']`    | Linux              | Windows    | Android |         |
