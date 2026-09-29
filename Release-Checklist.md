@@ -1,11 +1,12 @@
 * On Linux (Ubuntu 22 LTS for backward compatibility):
   - [ ] Update and install latest OpenXR-SDK-Source from github
     - [ ] Don't use external jsoncpp
+      - Run cmake three times: once for native linux_x86_64, once for android v8, and once for linux_aarch64
   - [ ] Update latest OpenXR-Registry from github
   - [ ] Build and install libclang
   - [ ] Pull latest pyopenxr sources from github
   - [ ] Pull latest pyopenxr_examples sources from github
-  - Run cmake twice: once for native x86_64, and once for android aarch64 cross-build
+  - Run cmake three times: once for native x86_64, and once for android aarch64 cross-build
     - [ ] Generate: Run CMake and configure/generate using top level CMakeLists.txt.
     - [ ] Build and install python api layer shared library
   - [ ] Run tests
