@@ -31,7 +31,15 @@ export CXX=${TOOLCHAIN}/bin/${TARGET}${API}-clang++
 export AR=${TOOLCHAIN}/bin/llvm-ar
 export RANLIB=${TOOLCHAIN}/bin/llvm-ranlib
 export PYTHON=$HOME/android/cpython/cross-build/build/python
+```
 
+```
+cd ~/git/OpenXR-SDK-Source/build_android
+make
+sudo make install
+cd src/api_layers
+make
+sudo make install
 ```
 
 ```bash
@@ -64,10 +72,13 @@ ls -lrt
 ```
 
 After a new build, transfer the following files to the android app project:
-* libc++_shared.so
-* libff.so
-* libpython3.14.so
-* python314.zip
-    * the whole python install tree, including:
-    * site-packages/xr, numpy, OpenGL
-    * even though an unpacked version of xr is in the app project, for live editing.
+ * lib
+    * libc++_shared.so
+    * libff.so
+    * libpython3.14.so
+    * python314.zip, which includes the whole python install tree, including:
+        * site-packages/xr, numpy, OpenGL (even though another unpacked version of xr is in the app project, for live editing)
+ * include
+    * openxr
+    * python3.14
+ * api_layers
