@@ -10,7 +10,7 @@ In addition to cross compiling python itself for android, pyopenxr requires cros
   * openssl
   * numpy
 
-I use the following shell script to set up the android cross compiling environment
+`android_env.sh` I use the following shell script to set up the android cross compiling environment. NOTE I should probably not use the redundant NDK folder and take everything from the android-sdk folder instead, which has an ndk subfolder in it.
 ```bash
 export API=24
 export NDK=$HOME/android/android-ndk-r27d
