@@ -1,3 +1,5 @@
+I lost my old notes. This is a sketch trying to reconstruct them.
+
 Python 3.14 is the first version to ship the android.py build script with the python source code.
 
 I started working on this by September 21, 2025, using a pre-release of Python 3.14
@@ -30,6 +32,35 @@ export AR=${TOOLCHAIN}/bin/llvm-ar
 export RANLIB=${TOOLCHAIN}/bin/llvm-ranlib
 export PYTHON=$HOME/android/cpython/cross-build/build/python
 
+```
+
+```bash
+# Set up cross build environment
+cd ~/android
+source android_env.sh
+
+# Remove previous pyopenxr installation
+cd $PREFIX/lib/python3.14/site-packages
+rm -rf xr
+rm -rf pyopenxr*-info
+cd ../..
+ls *.zip
+rm python314.zip
+
+# Build and install pyopenxr
+cd ~/git/pyopenxr
+$PYTHON -m build --wheel
+$PYTHON -m pip install dist/pyopenxr-<version>-py3-none-any.whl --target $PREFIX/lib/python3.14/site-packages --no-deps --ignore-installed --upgrade
+
+# Create a new python zip file
+cd $PREFIX/lib
+cd python3.14/site-packages
+find . -name '*.pyc' -delete
+find . -name '*.dll' -delete
+cd ..
+zip -r ../python314.zip ./*
+cd ..
+ls -lrt
 ```
 
 After a new build, transfer the following files to the android app project:
