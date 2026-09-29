@@ -31,3 +31,12 @@ export RANLIB=${TOOLCHAIN}/bin/llvm-ranlib
 export PYTHON=$HOME/android/cpython/cross-build/build/python
 
 ```
+
+After a new build, transfer the following files to the android app project:
+* libc++_shared.so
+* libff.so
+* libpython3.14.so
+* python314.zip
+    * the whole python install tree, including:
+    * site-packages/xr, numpy, OpenGL
+    * even though an unpacked version of xr is in the app project, for live editing.
