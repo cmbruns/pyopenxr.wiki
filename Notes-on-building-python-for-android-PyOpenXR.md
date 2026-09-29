@@ -33,6 +33,9 @@ export RANLIB=${TOOLCHAIN}/bin/llvm-ranlib
 export PYTHON=$HOME/android/cpython/cross-build/build/python
 ```
 
+Use CMake to build OpenXRSDKSource in and android-only build folder
+set cmake variables `ANDROID_ABI=arm64-v8a` and `ANDROID_PLATFORM=android-21`
+
 ```
 cd ~/git/OpenXR-SDK-Source/build_android
 make
